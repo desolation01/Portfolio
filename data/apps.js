@@ -11,28 +11,13 @@ import {
   Instagram,
 } from "lucide-react"
 
-// Only show these 4 icons on the desktop (3 portfolio + Resume)
+// Desktop icons arranged as two columns: projects/resume/contact | facebook/linkedin/github
 export const desktopApps = [
   {
     id: "projects",
     name: "Projects",
     icon: <img src="/folder.png" alt="Projects" width={32} height={32} />,
     initialPath: "Projects",
-  },
-  {
-    id: "github",
-    name: "GitHub",
-    icon: <Github size={32} color="#333" />,
-  },
-  {
-    id: "linkedin",
-    name: "LinkedIn",
-    icon: <Linkedin size={32} color="#0A66C2" />,
-  },
-  {
-    id: "facebook",
-    name: "Facebook",
-    icon: <img src="/facebook-logo.png" alt="Facebook" width={32} height={32} />,
   },
   {
     id: "resume-pdf",
@@ -43,6 +28,21 @@ export const desktopApps = [
     id: "contact",
     name: "Contact",
     icon: <Phone size={32} color="#0078d7" />,
+  },
+  {
+    id: "facebook",
+    name: "Facebook",
+    icon: <img src="/facebook-logo.png" alt="Facebook" width={32} height={32} />,
+  },
+  {
+    id: "linkedin",
+    name: "LinkedIn",
+    icon: <Linkedin size={32} color="#0A66C2" />,
+  },
+  {
+    id: "github",
+    name: "GitHub",
+    icon: <Github size={32} color="#333" />,
   },
 ]
 

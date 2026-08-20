@@ -5,10 +5,12 @@
 }
 
 .iconGrid {
-  display: flex;
-  flex-direction: column;
-  width:fit-content;
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(3, auto);
+  width: fit-content;
   gap: 15px;
   padding: 10px;
-  align-items: flex-start;
+  align-items: start;
+  justify-content: start;
 }
