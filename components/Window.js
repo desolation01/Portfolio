@@ -14,6 +14,7 @@ import CertificationsFolder from "./CertificationsFolder"
 import AdditionalInfoFolder from "./AdditionalInfoFolder"
 import GithubBrowser from "./GithubBrowser"
 import LinkedinBrowser from "./LinkedinBrowser"
+import FacebookBrowser from "./FacebookBrowser"
 import InstagramBrowser from "./InstagramBrowser"
 import MailBrowser from "./MailBrowser"
 import FileExplorer from "./FileExplorer"
@@ -45,7 +46,7 @@ function getInitialWindowPosition(appId) {
   } else {
     // Desktop sizing logic (existing code)
     // Adjust size for Chrome
-    if (appId === "chrome" || appId === "github" || appId === "linkedin" || appId === "instagram" || appId === "expense-tracker" || appId.startsWith("preview-")) {
+    if (appId === "chrome" || appId === "github" || appId === "linkedin" || appId === "facebook" || appId === "instagram" || appId === "expense-tracker" || appId.startsWith("preview-")) {
       width = Math.min(1000, windowWidth * 0.8) // 80% of screen width, max 1000px
       height = Math.min(600, windowHeight * 0.7) // 70% of screen height, max 600px
 
@@ -203,6 +204,8 @@ export default function Window({ app, onClose, isActive, onFocus, zIndex, onMini
         return <GithubBrowser />
       case "linkedin":
         return <LinkedinBrowser />
+      case "facebook":
+        return <FacebookBrowser />
       case "instagram":
         return <InstagramBrowser />
       case "mail":
@@ -253,6 +256,7 @@ export default function Window({ app, onClose, isActive, onFocus, zIndex, onMini
         app.id === "chrome" ||
         app.id === "github" ||
         app.id === "linkedin" ||
+        app.id === "facebook" ||
         app.id === "instagram" ||
         app.id === "mail" ||
         app.id === "expense-tracker" ||

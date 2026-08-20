@@ -30,6 +30,11 @@ export const desktopApps = [
     icon: <Linkedin size={32} color="#0A66C2" />,
   },
   {
+    id: "facebook",
+    name: "Facebook",
+    icon: <img src="/facebook-logo.png" alt="Facebook" width={32} height={32} />,
+  },
+  {
     id: "resume-pdf",
     name: "Resume",
     icon: <img src="/resume.png" alt="Resume" width={32} height={32} />,
