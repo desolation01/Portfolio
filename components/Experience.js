@@ -71,11 +71,11 @@ export default function Experience() {
         </div>
 
         <div className={styles.projectItem}>
-          <h3>Batch Mailer</h3>
+          <h3>Snap2Email</h3>
           <ul>
-            <li>A job application assistant that sends tailored resumes and cover letters via AI.</li>
-            <li>AI-powered cover letter generation per job description.</li>
-            <li>Gmail OAuth integration for sending.</li>
+            <li>A tool that captures screenshots and sends them directly via email.</li>
+            <li>One-click screenshot capture and email composition.</li>
+            <li>Clean, minimal interface focused on the core task.</li>
           </ul>
         </div>
       </section>

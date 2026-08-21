@@ -20,11 +20,11 @@ export default function FileExplorer({ openWindow, initialPath }) {
           icon: <img src="/folder.png" alt="Folder" width={16} height={16} />,
           url: "https://trucking-records.vercel.app",
         },
-        "Batch Mailer": {
-          id: "project-batch-mailer",
-          name: "Batch Mailer",
+        "Snap2Email": {
+          id: "preview-snap2email",
+          name: "Snap2Email",
           icon: <img src="/folder.png" alt="Folder" width={16} height={16} />,
-          project: "batch-mailer",
+          url: "https://snap2email.vercel.app",
         },
       }
       if (projectApps[itemName]) {
@@ -150,9 +150,9 @@ export default function FileExplorer({ openWindow, initialPath }) {
                   <img src="/folder.png" alt="Folder" width={40} height={40} />
                   <span>FastHaul Ops</span>
                 </div>
-                <div className={styles.fileItem} onClick={(e) => { e.stopPropagation(); handleItemClick("folder", "Batch Mailer") }}>
+                <div className={styles.fileItem} onClick={(e) => { e.stopPropagation(); handleItemClick("folder", "Snap2Email") }}>
                   <img src="/folder.png" alt="Folder" width={40} height={40} />
-                  <span>Batch Mailer</span>
+                  <span>Snap2Email</span>
                 </div>
               </>
             )}
