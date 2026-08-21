@@ -29,14 +29,15 @@ const PROJECTS = [
     ],
   },
   {
-    id: "batch-mailer",
-    name: "Batch Mailer",
-    tech: "React · TypeScript · OpenRouter",
+    id: "snap2email",
+    name: "Snap2Email",
+    liveUrl: "https://snap2email.vercel.app",
+    previewUrl: "https://snap2email.vercel.app",
+    tech: "React · TypeScript · Email API",
     points: [
-      "A job application assistant that sends tailored resumes and cover letters to companies based on job descriptions.",
-      "AI-powered cover letter generation per job description.",
-      "Gmail OAuth integration for sending.",
-      "Batch processing for multiple applications.",
+      "A tool that captures screenshots and sends them directly via email — quick sharing without saving files.",
+      "One-click screenshot capture and email composition.",
+      "Clean, minimal interface focused on the core task.",
     ],
   },
 ]

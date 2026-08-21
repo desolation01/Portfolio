@@ -20,6 +20,7 @@ import MailBrowser from "./MailBrowser"
 import FileExplorer from "./FileExplorer"
 import ResumePdfViewer from "./ResumePdfViewer"
 import ExpensePreview from "./ExpensePreview"
+import GenericPreview from "./GenericPreview"
 
 function getInitialWindowPosition(appId) {
   // Get window dimensions
@@ -217,6 +218,10 @@ export default function Window({ app, onClose, isActive, onFocus, zIndex, onMini
       case "expense-tracker":
         return <ExpensePreview />
       default:
+        // Handle preview windows from Projects folder
+        if (app.id && app.id.startsWith("preview-")) {
+          return <GenericPreview url={app.url} name={app.name} />
+        }
         return (
           <div className={styles.emptyContent}>
             <h2>Welcome to {app.name}</h2>
