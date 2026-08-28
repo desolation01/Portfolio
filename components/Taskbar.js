@@ -2,6 +2,7 @@
 import styles from "./Taskbar.module.css"
 import { Search, Mail } from "lucide-react"
 import { useState, useEffect } from "react"
+import SearchPanel from "./SearchPanel"
 
 export default function Taskbar({
   toggleStartMenu,
@@ -16,6 +17,7 @@ export default function Taskbar({
   const [showTooltip, setShowTooltip] = useState(null)
   const [hoveredIcon, setHoveredIcon] = useState(null)
   const [isSmallScreen, setIsSmallScreen] = useState(false)
+  const [searchOpen, setSearchOpen] = useState(false)
 
   // Check screen size on mount and resize
   useEffect(() => {
@@ -94,7 +96,7 @@ export default function Taskbar({
               setShowTooltip(null)
               setHoveredIcon(null)
             }}
-            onClick={() => handleOpenApp("search")}
+            onClick={() => setSearchOpen((v) => !v)}
           >
             <Search size={14} className={styles.searchIcon} />
             <span className={styles.searchText}>Type here to search</span>
@@ -317,6 +319,12 @@ export default function Taskbar({
           {showTooltip === "Show desktop" && <div className={styles.tooltip}>Show desktop</div>}
         </div>
       </div>
+
+      <SearchPanel
+        open={searchOpen}
+        onClose={() => setSearchOpen(false)}
+        openWindow={openWindow}
+      />
     </div>
   )
 }
